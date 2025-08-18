@@ -3,304 +3,829 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>랜딩페이지 | 혁신적인 솔루션</title>
+    <title>글쓰기 마스터 클래스 - 4주 완성 글쓰기 특강</title>
+    <meta name="description" content="초등 5학년부터 중학 3학년까지, 4주 만에 완성하는 체계적 글쓰기 특강. 16년차 독서논술 전문가 김태희 선생님과 함께하세요.">
     
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="혁신적인 솔루션을 제공하는 랜딩페이지입니다. 최고의 서비스로 당신의 비즈니스를 성장시키세요.">
-    <meta name="keywords" content="랜딩페이지, 솔루션, 비즈니스, 혁신">
-    <meta name="author" content="Your Name">
-    
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://yourusername.github.io/landing-page/">
-    <meta property="og:title" content="랜딩페이지 | 혁신적인 솔루션">
-    <meta property="og:description" content="혁신적인 솔루션을 제공하는 랜딩페이지입니다.">
-    <meta property="og:image" content="https://yourusername.github.io/landing-page/assets/og-image.jpg">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://yourusername.github.io/landing-page/">
-    <meta property="twitter:title" content="랜딩페이지 | 혁신적인 솔루션">
-    <meta property="twitter:description" content="혁신적인 솔루션을 제공하는 랜딩페이지입니다.">
-    <meta property="twitter:image" content="https://yourusername.github.io/landing-page/assets/og-image.jpg">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico">
+    <meta property="og:title" content="글쓰기 마스터 클래스 - 4주 완성 글쓰기 특강">
+    <meta property="og:description" content="초등 5학년부터 중학 3학년까지, 4주 만에 완성하는 체계적 글쓰기 특강">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' fill='%231d4ed8'/%3E%3Ctext x='600' y='315' fill='white' font-size='48' text-anchor='middle' font-family='Arial'%3E글쓰기 마스터 클래스%3C/text%3E%3C/svg%3E">
     
-    <!-- CSS -->
-    <link rel="stylesheet" href="./css/style.css">
+    <meta name="theme-color" content="#1d4ed8">
     
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        body { 
+            font-family: 'Noto Sans KR', sans-serif; 
+            background-color: #FDFBF7;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+        .tab-active {
+            background-color: #1d4ed8;
+            color: white;
+        }
+        .carousel-container {
+            overflow: hidden;
+        }
+        .carousel-track {
+            display: flex;
+            transition: transform 0.3s ease;
+        }
+        .accordion-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .accordion-panel.open {
+            max-height: 200px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .focus-visible:focus {
+            outline: 2px solid #1d4ed8;
+            outline-offset: 2px;
+        }
+    </style>
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">
-                    <i class="fas fa-rocket"></i>
-                    <span>YourBrand</span>
-                </a>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">홈</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">소개</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#services" class="nav-link">서비스</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">연락처</a>
-                </li>
-            </ul>
-            <div class="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    혁신적인 솔루션으로<br>
-                    <span class="gradient-text">비즈니스를 성장시키세요</span>
+<body class="text-gray-800">
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-8 h-8 text-blue-700" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    <span class="text-xl font-bold text-blue-800">글쓰기 마스터</span>
+                </div>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#problem" class="hover:text-blue-700 focus-visible">고민</a></li>
+                    <li><a href="#solution" class="hover:text-blue-700 focus-visible">해결책</a></li>
+                    <li><a href="#curriculum" class="hover:text-blue-700 focus-visible">커리큘럼</a></li>
+                    <li><a href="#instructor" class="hover:text-blue-700 focus-visible">강사소개</a></li>
+                    <li><a href="#reviews" class="hover:text-blue-700 focus-visible">후기</a></li>
+                    <li><a href="#pricing" class="hover:text-blue-700 focus-visible bg-blue-700 text-white px-4 py-2 rounded-lg">수강신청</a></li>
+                </ul>
+                <button id="mobile-menu-btn" class="md:hidden focus-visible" aria-label="메뉴 열기">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                <a href="#problem" class="block py-2 hover:text-blue-700">고민</a>
+                <a href="#solution" class="block py-2 hover:text-blue-700">해결책</a>
+                <a href="#curriculum" class="block py-2 hover:text-blue-700">커리큘럼</a>
+                <a href="#instructor" class="block py-2 hover:text-blue-700">강사소개</a>
+                <a href="#reviews" class="block py-2 hover:text-blue-700">후기</a>
+                <a href="#pricing" class="block py-2 bg-blue-700 text-white px-4 py-2 rounded-lg mt-2 text-center">수강신청</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-bg pt-24 pb-16 text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    4주 완성<br>
+                    <span class="text-yellow-300">글쓰기 마스터</span> 클래스
                 </h1>
-                <p class="hero-description">
-                    최신 기술과 창의적인 아이디어로 당신의 비즈니스에 새로운 가능성을 제공합니다.
-                    지금 시작해보세요.
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    수행평가 55%의 시대, 글쓰기가 성적을 좌우합니다
                 </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-play"></i>
-                        시작하기
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#pricing" class="bg-yellow-400 text-blue-900 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 focus-visible">
+                        지금 수강신청하기
                     </a>
-                    <a href="#about" class="btn btn-secondary">
-                        <i class="fas fa-info-circle"></i>
-                        더 알아보기
+                    <a href="#curriculum" class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-800 focus-visible">
+                        커리큘럼 보기
                     </a>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="hero-illustration">
-                    <i class="fas fa-laptop-code"></i>
-                </div>
-            </div>
-        </div>
-        <div class="hero-scroll">
-            <a href="#about">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2>우리는 누구인가요?</h2>
-                <p>혁신과 품질을 추구하는 전문가 팀입니다</p>
+        <section id="problem" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">혹시 우리 아이 이야기인가요?</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="relative">
+                        <canvas id="assessmentChart" width="300" height="300" class="mx-auto"></canvas>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">생각 정리의 어려움</h3>
+                                <p class="text-gray-600">머릿속 생각은 많은데 글로 표현하기 어려워해요</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-orange-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">시작에 대한 두려움</h3>
+                                <p class="text-gray-600">백지 앞에서 첫 문장을 쓰는 것부터 막막해해요</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-yellow-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">논리적 표현의 부재</h3>
+                                <p class="text-gray-600">자신의 의견을 체계적으로 전달하지 못해요</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>전문성과 혁신의 만남</h3>
-                    <p>
-                        우리는 최신 기술과 창의적인 솔루션으로 고객의 니즈를 충족시키는 것을 목표로 합니다.
-                        다년간의 경험과 전문성을 바탕으로 최고의 서비스를 제공합니다.
+        </section>
+
+        <section id="solution" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">4주면 이렇게 달라집니다</h2>
+                
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <article class="bg-white p-6 rounded-lg shadow-lg border border-gray-100 card-hover transition-all duration-300">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-blue-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">글의 설계도 습득</h3>
+                        <p class="text-gray-600">체계적인 글쓰기 구조와 전개 방법을 완전히 마스터합니다</p>
+                    </article>
+                    
+                    <article class="bg-white p-6 rounded-lg shadow-lg border border-gray-100 card-hover transition-all duration-300">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-green-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">나만의 생각 표현</h3>
+                        <p class="text-gray-600">자신만의 독창적인 아이디어를 논리적으로 표현할 수 있게 됩니다</p>
+                    </article>
+                    
+                    <article class="bg-white p-6 rounded-lg shadow-lg border border-gray-100 card-hover transition-all duration-300">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-purple-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 14l9-5-9-5-9 5 9 5z M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">전 과목 경쟁력 확보</h3>
+                        <p class="text-gray-600">국어뿐만 아니라 모든 과목의 서술형 평가에서 우위를 점합니다</p>
+                    </article>
+                    
+                    <article class="bg-white p-6 rounded-lg shadow-lg border border-gray-100 card-hover transition-all duration-300">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-yellow-700" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">평생 자산 형성</h3>
+                        <p class="text-gray-600">입시와 취업, 사회생활까지 이어지는 글쓰기 역량을 기릅니다</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculum" class="py-16 bg-blue-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">체계적인 4주 커리큘럼</h2>
+                
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-1">
+                        <div class="bg-white rounded-lg p-4 shadow-lg">
+                            <div class="space-y-2">
+                                <button class="w-full text-left p-4 rounded-lg tab-active focus-visible" role="tab" data-week="1" aria-selected="true">
+                                    <div class="font-bold">1주차</div>
+                                    <div class="text-sm opacity-90">문장력 & 핵심문장</div>
+                                </button>
+                                <button class="w-full text-left p-4 rounded-lg hover:bg-gray-50 focus-visible" role="tab" data-week="2" aria-selected="false">
+                                    <div class="font-bold">2주차</div>
+                                    <div class="text-sm opacity-90">구조화 & 개요</div>
+                                </button>
+                                <button class="w-full text-left p-4 rounded-lg hover:bg-gray-50 focus-visible" role="tab" data-week="3" aria-selected="false">
+                                    <div class="font-bold">3주차</div>
+                                    <div class="text-sm opacity-90">논증 & 근거</div>
+                                </button>
+                                <button class="w-full text-left p-4 rounded-lg hover:bg-gray-50 focus-visible" role="tab" data-week="4" aria-selected="false">
+                                    <div class="font-bold">4주차</div>
+                                    <div class="text-sm opacity-90">완성 & 피드백</div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:col-span-2">
+                        <div class="bg-white rounded-lg p-8 shadow-lg">
+                            <div role="tabpanel" id="week-1" class="curriculum-content">
+                                <h3 class="text-2xl font-bold mb-4 text-blue-800">1주차: 문장력 & 핵심문장</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>완전한 문장 쓰기의 기본 원리 학습</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>주제문과 뒷받침 문장의 구조 이해</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>명확하고 간결한 표현법 연습</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>개인별 맞춤 문장 첨삭 진행</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div role="tabpanel" id="week-2" class="curriculum-content hidden">
+                                <h3 class="text-2xl font-bold mb-4 text-blue-800">2주차: 구조화 & 개요</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>서론-본론-결론의 3단 구성 마스터</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>논리적 개요 작성법 학습</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>단락별 핵심 내용 배치 연습</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>글의 전체적 흐름 설계 능력 배양</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div role="tabpanel" id="week-3" class="curriculum-content hidden">
+                                <h3 class="text-2xl font-bold mb-4 text-blue-800">3주차: 논증 & 근거</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>설득력 있는 근거 제시 방법</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>사실과 의견의 구분 및 활용</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>반박 예상 및 재반박 기법</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>논리적 오류 찾기 및 수정</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div role="tabpanel" id="week-4" class="curriculum-content hidden">
+                                <h3 class="text-2xl font-bold mb-4 text-blue-800">4주차: 완성 & 피드백</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>종합 글쓰기 프로젝트 진행</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>동료 평가 및 상호 첨삭</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>개인별 맞춤 최종 피드백</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-2 h-2 bg-blue-700 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                        <span>글쓰기 포트폴리오 완성</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="instructor" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">강사 소개</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+                    <div class="text-center">
+                        <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                            <svg class="w-32 h-32 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-3xl font-bold mb-2">김태희</h3>
+                        <p class="text-xl text-blue-700 mb-6">독서논술 전문 원장</p>
+                        <p class="text-lg mb-8 leading-relaxed">
+                            16년간 학생들의 글쓰기 실력 향상에 전념해온 독서논술 전문가입니다. 
+                            체계적이고 실용적인 교육 방법으로 수많은 학생들이 글쓰기에 자신감을 
+                            갖도록 도와왔습니다.
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div class="bg-gray-50 px-4 py-3 rounded-lg">
+                                <span class="font-semibold text-blue-800">16년차 독서논술 전문가</span>
+                            </div>
+                            <div class="bg-gray-50 px-4 py-3 rounded-lg">
+                                <span class="font-semibold text-blue-800">전국 모의논술 지도</span>
+                            </div>
+                            <div class="bg-gray-50 px-4 py-3 rounded-lg">
+                                <span class="font-semibold text-blue-800">학교 연계 특강 다수</span>
+                            </div>
+                            <div class="bg-gray-50 px-4 py-3 rounded-lg">
+                                <span class="font-semibold text-blue-800">누적 수강생 1,200명</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">수강생 후기</h2>
+                
+                <div class="max-w-4xl mx-auto">
+                    <div class="carousel-container relative">
+                        <div class="carousel-track" id="reviewTrack">
+                            <article class="w-full flex-shrink-0 bg-white p-8 rounded-lg shadow-lg mx-4">
+                                <div class="flex items-start mb-6">
+                                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold text-blue-700">김</span>
+                                    </div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold">김○○ 학부모</h4>
+                                        <p class="text-gray-600 text-sm">중학교 2학년</p>
+                                    </div>
+                                </div>
+                                <p class="text-lg mb-4">
+                                    "글쓰기를 어려워하던 아이가 4주 만에 이렇게 달라질 줄 몰랐어요. 
+                                    특히 논리적으로 생각을 정리하는 능력이 눈에 띄게 향상되었습니다."
+                                </p>
+                                <div class="flex text-yellow-400">
+                                    <span>★★★★★</span>
+                                </div>
+                            </article>
+                            
+                            <article class="w-full flex-shrink-0 bg-white p-8 rounded-lg shadow-lg mx-4">
+                                <div class="flex items-start mb-6">
+                                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold text-green-700">박</span>
+                                    </div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold">박○○ 학생</h4>
+                                        <p class="text-gray-600 text-sm">초등학교 6학년</p>
+                                    </div>
+                                </div>
+                                <p class="text-lg mb-4">
+                                    "처음에는 글쓰기가 무서웠는데, 선생님께서 차근차근 알려주셔서 
+                                    이제는 글 쓰는 것이 재미있어졌어요. 국어 성적도 많이 올랐습니다!"
+                                </p>
+                                <div class="flex text-yellow-400">
+                                    <span>★★★★★</span>
+                                </div>
+                            </article>
+                            
+                            <article class="w-full flex-shrink-0 bg-white p-8 rounded-lg shadow-lg mx-4">
+                                <div class="flex items-start mb-6">
+                                    <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold text-purple-700">이</span>
+                                    </div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold">이○○ 학부모</h4>
+                                        <p class="text-gray-600 text-sm">중학교 1학년</p>
+                                    </div>
+                                </div>
+                                <p class="text-lg mb-4">
+                                    "체계적인 커리큘럼과 개인별 맞춤 지도로 아이의 글쓰기 실력이 
+                                    확실히 늘었습니다. 다른 과목 수행평가에서도 도움이 많이 되고 있어요."
+                                </p>
+                                <div class="flex text-yellow-400">
+                                    <span>★★★★★</span>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <button class="absolute left-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 focus-visible" id="prevBtn" aria-label="이전 후기">
+                            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        
+                        <button class="absolute right-4 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 focus-visible" id="nextBtn" aria-label="다음 후기">
+                            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div class="flex justify-center mt-6 space-x-2" id="carouselIndicators">
+                        <button class="w-3 h-3 bg-blue-600 rounded-full focus-visible" aria-label="첫 번째 후기"></button>
+                        <button class="w-3 h-3 bg-gray-300 rounded-full focus-visible" aria-label="두 번째 후기"></button>
+                        <button class="w-3 h-3 bg-gray-300 rounded-full focus-visible" aria-label="세 번째 후기"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">자주 묻는 질문</h2>
+                
+                <div class="max-w-3xl mx-auto">
+                    <div class="space-y-4">
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus-visible" aria-expanded="false">
+                                <span>수업은 몇 명으로 진행되나요?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="accordion-panel">
+                                <div class="p-6 pt-0 text-gray-600">
+                                    개인별 맞춤 지도를 위해 최대 8명의 소수 정예로 수업을 진행합니다. 
+                                    각 학생의 수준과 특성에 맞는 개별 피드백을 제공합니다.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus-visible" aria-expanded="false">
+                                <span>초등학생도 수강 가능한가요?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="accordion-panel">
+                                <div class="p-6 pt-0 text-gray-600">
+                                    네, 초등학교 5학년부터 중학교 3학년까지 수강 가능합니다. 
+                                    학년별 수준에 맞는 맞춤형 교재와 지도법을 사용합니다.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus-visible" aria-expanded="false">
+                                <span>수업료 환불은 어떻게 되나요?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="accordion-panel">
+                                <div class="p-6 pt-0 text-gray-600">
+                                    수업 시작 전까지는 100% 환불 가능하며, 수업 진행 중에는 
+                                    소비자분쟁조정위원회 기준에 따라 환불해드립니다.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-gray-200 rounded-lg">
+                            <button class="w-full text-left p-6 font-semibold flex justify-between items-center focus-visible" aria-expanded="false">
+                                <span>온라인 수업도 가능한가요?</span>
+                                <svg class="w-5 h-5 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                                </svg>
+                            </button>
+                            <div class="accordion-panel">
+                                <div class="p-6 pt-0 text-gray-600">
+                                    현재는 오프라인 수업만 진행하고 있습니다. 
+                                    직접 대면을 통한 세밀한 지도와 첨삭이 더욱 효과적이기 때문입니다.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="py-16 bg-blue-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">수강 안내</h2>
+                
+                <div class="max-w-2xl mx-auto">
+                    <div class="bg-white rounded-lg shadow-xl p-8 text-center relative">
+                        <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                            <span class="bg-red-500 text-white px-6 py-2 rounded-full font-bold">한정 특가</span>
+                        </div>
+                        
+                        <h3 class="text-2xl font-bold mb-4">4주 완성 글쓰기 마스터 클래스</h3>
+                        
+                        <div class="mb-8">
+                            <div class="text-gray-500 line-through text-xl mb-2">정가 199,000원</div>
+                            <div class="text-4xl font-bold text-blue-800 mb-2">129,000원</div>
+                            <div class="text-green-600 font-semibold">35% 할인</div>
+                        </div>
+                        
+                        <div class="text-left mb-8 space-y-3">
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span><strong>대상:</strong> 초등 5학년 ~ 중등 3학년</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span><strong>모집 기간:</strong> ~3월 15일까지</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span><strong>개강일:</strong> 3월 22일</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span><strong>입금 계좌:</strong> 국민은행 123-456-789012</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#" class="block bg-blue-700 text-white py-4 px-8 rounded-lg font-bold text-lg hover:bg-blue-800 transition-colors focus-visible">
+                            지금 바로 수강신청하기
+                        </a>
+                        
+                        <p class="text-sm text-gray-500 mt-4">
+                            * 선착순 마감 / 문의: 010-1234-5678
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8 text-blue-400" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span class="text-xl font-bold">글쓰기 마스터</span>
+                    </div>
+                    <p class="text-gray-300">
+                        체계적인 글쓰기 교육으로<br>
+                        학생들의 미래를 열어갑니다
                     </p>
-                    <div class="features">
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>10년 이상의 경험</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>1000+ 성공적인 프로젝트</span>
-                        </div>
-                        <div class="feature">
-                            <i class="fas fa-check-circle"></i>
-                            <span>24/7 고객 지원</span>
-                        </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">연락처</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <p>전화: 010-1234-5678</p>
+                        <p>이메일: contact@writemaster.kr</p>
+                        <p>주소: 서울특별시 강남구 테헤란로 123</p>
                     </div>
                 </div>
-                <div class="about-stats">
-                    <div class="stat">
-                        <div class="stat-number">1000+</div>
-                        <div class="stat-label">프로젝트 완료</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">500+</div>
-                        <div class="stat-label">만족한 고객</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">99%</div>
-                        <div class="stat-label">성공률</div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">바로가기</h4>
+                    <div class="space-y-2">
+                        <a href="#curriculum" class="block text-gray-300 hover:text-white">커리큘럼</a>
+                        <a href="#instructor" class="block text-gray-300 hover:text-white">강사소개</a>
+                        <a href="#reviews" class="block text-gray-300 hover:text-white">수강후기</a>
+                        <a href="#pricing" class="block text-gray-300 hover:text-white">수강신청</a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <div class="section-header">
-                <h2>우리의 서비스</h2>
-                <p>다양한 분야에서 전문적인 솔루션을 제공합니다</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>웹 개발</h3>
-                    <p>현대적이고 반응형인 웹사이트를 개발합니다. 최신 기술스택을 활용하여 최고의 사용자 경험을 제공합니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <h3>모바일 앱</h3>
-                    <p>iOS와 Android 플랫폼을 위한 네이티브 및 크로스플랫폼 모바일 애플리케이션을 개발합니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>디지털 마케팅</h3>
-                    <p>데이터 기반의 디지털 마케팅 전략으로 브랜드 인지도를 높이고 매출을 증대시킵니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cloud"></i>
-                    </div>
-                    <h3>클라우드 솔루션</h3>
-                    <p>확장 가능하고 안전한 클라우드 인프라 구축 및 마이그레이션 서비스를 제공합니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>보안 컨설팅</h3>
-                    <p>사이버 보안 위협으로부터 비즈니스를 보호하는 종합적인 보안 솔루션을 제공합니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3>AI/ML 솔루션</h3>
-                    <p>인공지능과 머신러닝 기술을 활용하여 비즈니스 프로세스를 자동화하고 최적화합니다.</p>
-                    <a href="#" class="service-link">더 보기 <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2>연락하세요</h2>
-                <p>프로젝트에 대해 상담하고 싶으시다면 언제든 연락해주세요</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>연락처 정보</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <span>이메일</span>
-                            <a href="mailto:contact@yourdomain.com">contact@yourdomain.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <span>전화</span>
-                            <a href="tel:+821012345678">+82 10-1234-5678</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <span>주소</span>
-                            <p>서울특별시 강남구<br>테헤란로 123, 456빌딩 7층</p>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                    </div>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <label for="name">이름</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">이메일</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">제목</label>
-                        <input type="text" id="subject" name="subject" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">메시지</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">
-                        <i class="fas fa-paper-plane"></i>
-                        메시지 보내기
-                    </button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <i class="fas fa-rocket"></i>
-                    <span>YourBrand</span>
-                </div>
-                <p>&copy; 2024 YourBrand. All rights reserved.</p>
-                <div class="footer-links">
-                    <a href="#">개인정보처리방침</a>
-                    <a href="#">이용약관</a>
-                    <a href="#">쿠키정책</a>
-                </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 글쓰기 마스터. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+    <script defer>
+        document.addEventListener('DOMContentLoaded', function() {
+            initMobileMenu();
+            initChart();
+            initCurriculum();
+            initCarousel();
+            initAccordion();
+            initSmoothScroll();
+        });
 
-    <!-- JavaScript -->
-    <script src="./js/script.js"></script>
+        function initMobileMenu() {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            menuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        function initChart() {
+            const ctx = document.getElementById('assessmentChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['수행평가(글쓰기 포함)', '지필고사'],
+                    datasets: [{
+                        data: [55, 45],
+                        backgroundColor: ['#1d4ed8', '#94a3b8'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                padding: 20,
+                                font: {
+                                    family: 'Noto Sans KR',
+                                    size: 14
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function initCurriculum() {
+            const tabs = document.querySelectorAll('[role="tab"]');
+            const panels = document.querySelectorAll('[role="tabpanel"]');
+            
+            tabs.forEach((tab, index) => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => {
+                        t.classList.remove('tab-active');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    panels.forEach(p => p.classList.add('hidden'));
+                    
+                    this.classList.add('tab-active');
+                    this.setAttribute('aria-selected', 'true');
+                    document.getElementById(`week-${this.dataset.week}`).classList.remove('hidden');
+                });
+                
+                tab.addEventListener('keydown', function(e) {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        const nextTab = tabs[(index + 1) % tabs.length];
+                        nextTab.focus();
+                        nextTab.click();
+                    } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        const prevTab = tabs[(index - 1 + tabs.length) % tabs.length];
+                        prevTab.focus();
+                        prevTab.click();
+                    } else if (e.key === 'Home') {
+                        e.preventDefault();
+                        tabs[0].focus();
+                        tabs[0].click();
+                    } else if (e.key === 'End') {
+                        e.preventDefault();
+                        tabs[tabs.length - 1].focus();
+                        tabs[tabs.length - 1].click();
+                    }
+                });
+            });
+        }
+
+        function initCarousel() {
+            const track = document.getElementById('reviewTrack');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const indicators = document.querySelectorAll('#carouselIndicators button');
+            let currentSlide = 0;
+            const totalSlides = 3;
+            
+            function goToSlide(slideIndex) {
+                track.style.transform = `translateX(-${slideIndex * 100}%)`;
+                indicators.forEach((indicator, index) => {
+                    indicator.classList.toggle('bg-blue-600', index === slideIndex);
+                    indicator.classList.toggle('bg-gray-300', index !== slideIndex);
+                });
+                currentSlide = slideIndex;
+            }
+            
+            nextBtn.addEventListener('click', function() {
+                goToSlide((currentSlide + 1) % totalSlides);
+            });
+            
+            prevBtn.addEventListener('click', function() {
+                goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+            });
+            
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', function() {
+                    goToSlide(index);
+                });
+            });
+            
+            let startX = 0;
+            let currentX = 0;
+            
+            track.addEventListener('touchstart', function(e) {
+                startX = e.touches[0].clientX;
+            });
+            
+            track.addEventListener('touchmove', function(e) {
+                currentX = e.touches[0].clientX;
+            });
+            
+            track.addEventListener('touchend', function(e) {
+                const diffX = startX - currentX;
+                if (Math.abs(diffX) > 50) {
+                    if (diffX > 0) {
+                        goToSlide((currentSlide + 1) % totalSlides);
+                    } else {
+                        goToSlide((currentSlide - 1 + totalSlides) % totalSlides);
+                    }
+                }
+            });
+            
+            setInterval(function() {
+                goToSlide((currentSlide + 1) % totalSlides);
+            }, 5000);
+        }
+
+        function initAccordion() {
+            const accordionBtns = document.querySelectorAll('#faq button[aria-expanded]');
+            
+            accordionBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const panel = this.nextElementSibling;
+                    const isOpen = this.getAttribute('aria-expanded') === 'true';
+                    
+                    accordionBtns.forEach(otherBtn => {
+                        otherBtn.setAttribute('aria-expanded', 'false');
+                        otherBtn.nextElementSibling.classList.remove('open');
+                        otherBtn.querySelector('svg').style.transform = 'rotate(0deg)';
+                    });
+                    
+                    if (!isOpen) {
+                        this.setAttribute('aria-expanded', 'true');
+                        panel.classList.add('open');
+                        this.querySelector('svg').style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+        }
+
+        function initSmoothScroll() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+    </script>
 </body>
 </html>
